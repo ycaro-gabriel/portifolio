@@ -1,1 +1,3 @@
-# portifolio
+# portifolio-1DTF-2T
+
+projeto desenvolvido no Colegio Estadual Dr. Gastão Vidigal, na turma do 1DTF em 2026. Esse portifolio tem como objetivo desenvolver a utilidade e a função de cada código do HTML, CSS e JS. As imagens, vídeos e audios aqui usados foram retirados...
